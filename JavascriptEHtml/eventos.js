@@ -5,19 +5,31 @@
 // a manipulação de acões do usuário como cliques, movimentos do mouse
 // pressionamentos de teclas, e muito mais
 // um exemplo abaixo:
+
 // abaixo é a função em resposta a um evento
 function apertoDoBotao(){
     alert('você apertou o botão')
 }
+
+// abaixo é a função em resposta a um evento
 function passarMouse(){
     alert('passou o mouse no botao')
 }
+
+// abaixo é a função em resposta a um evento
+// que terá acesso ao objeto Event passado por addEventListener
+function apertaDOBotaoTerminal(event){
+    console.log('Tipo do evento: ',event.type)
+    console.log('Elemento com o addEventListener: ',event.currentTarget)
+}
+
 // abaixo é o javascript resgatando o elemento no html
 const botao = document.getElementById('btn')
 // abaixo, quando o evento onclick que significar quando clicado,
 // ou seja, quando o elemento vinculado a constante botao for clicado
 // ele respondera com a função apertoDoBotao
 botao.onclick = apertoDoBotao;
+
 // uma outra forma de fazer isso é com o método addEventListener
 // ele adicionar uma especie de ouvinte ao elemento e passar para ele
 // o tipo de interação ou evento e a função que executara quando o evento ocorrer
@@ -25,3 +37,15 @@ botao.addEventListener('mouseover',passarMouse);
 // acima, o botao tem um ouvinte(addEventListener) que esperar um evento
 // mouseover que significar quando o mouse passar pelo elemento
 // executara a função passarMouse
+
+// quando usado o addEventListener, ele é capaz de passar um objeto chamado event
+// para a função que fará a manipulação do evento, esse objeto terá algumas
+// propriedades que podem ser resgatadas como, por exemplo, o tipo de evento
+// do objeto event, um exemplo abaixo:
+const botao2 = document.getElementById('btn2')
+botao2.addEventListener('click',apertaDOBotaoTerminal)
+// Acima após o evento 'click' que significar quando clicado, será disparado
+// a função apertaDOBotaoTerminal que automaticamente recebe o objeto event
+// e dentro da função, ocorrerá a manipulação desse objeto, no caso da função
+// ele apenas demonstrar o tipo de evento que o disparou e o objeto que o chamou.
+// O objet event possui muito mais propriedades dos que a demonstrada
