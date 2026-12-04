@@ -49,3 +49,14 @@ botao2.addEventListener('click',apertaDOBotaoTerminal)
 // e dentro da função, ocorrerá a manipulação desse objeto, no caso da função
 // ele apenas demonstrar o tipo de evento que o disparou e o objeto que o chamou.
 // O objet event possui muito mais propriedades dos que a demonstrada
+
+// Para remover o ouvinte(addEventListener) afim de não causar repetições de eventos
+// usasse o método removeEventListener, é similar ao addEventListener
+// onde antes dele é passado o elemento e depois, entre parênteses, passado o
+// tipo de evento(como click) e a função, é importante prestar atenção no tipo de evento
+// e a função, tem que ser os mesmo passados para addEventListener afim de não causar
+// erros de logica, um exemplo abaixo:
+botao.removeEventListener('mouseover',passarMouse);
+// acima a constante botao tem seu ouvinte removido que indicar sobre o evento mouseover
+// e a função passarMouse, sem essa linha de código, a linha 36 seria executada todas às
+// vezes quando o mouse passar pelo botao
