@@ -60,3 +60,39 @@ botao.removeEventListener('mouseover',passarMouse);
 // acima a constante botao tem seu ouvinte removido que indicar sobre o evento mouseover
 // e a função passarMouse, sem essa linha de código, a linha 36 seria executada todas às
 // vezes quando o mouse passar pelo botao
+
+// Agora que vimos como executar e remover eventos, chegou a hora de saber outros tipos de evento
+// envolvendo especificamente o mouse, como:
+// click: Este evento é acionado quando um usuário clica em um elemento.
+// dblclick: Este evento é acionado quando um usuário clica duas vezes rapidamente em um elemento.
+// mousedown: Este evento é acionado quando o botão do mouse é pressionado sobre um elemento.
+// mouseup: Este evento é acionado quando o botão do mouse é liberado após ter sido pressionado
+// sobre um elemento.
+// mousemove: Este evento é acionado quando o cursor do mouse se move sobre um elemento.
+// mouseover: Este evento é acionado quando o cursor do mouse entra na área de um elemento.
+// mouseout: Este evento é acionado quando o cursor do mouse deixa a área de um elemento.
+// mouseenter: Este evento é acionado quando o cursor do mouse entra na área de um elemento,
+// mas não se propaga aos elementos descendentes.
+// mouseleave: Este evento é acionado quando o cursor do mouse deixa a área de um elemento,
+// mas não se propaga aos elementos descendentes.
+// Um exemplo abaixo envolvendo alguns novos tipos de eventos acima:
+const botao3 = document.getElementById('btn3')
+function mudarCor(event){
+    event.currentTarget.style.background = 'yellow'
+}
+function mudarCor2(event){
+    event.currentTarget.style.background = 'blue'
+}
+function mudarCor3(event){
+    event.currentTarget.style.background = 'red'
+}
+function mudarCor4(event){
+    event.currentTarget.style.background = 'white'
+}
+botao3.addEventListener('click',mudarCor);
+botao3.addEventListener('mousedown',mudarCor2);
+botao3.addEventListener('mouseover',mudarCor3);
+botao3.addEventListener('mouseout',mudarCor4);
+// acima, o elemento html associado a constante botao3 mudara de cor dependendo do tipo de evento
+// ao clique, mudar a cor pra yellow, ao manter pressionado mudar para blue
+// quando o mouse entrar na area do elemento, mudar pra red e quando deixar, mudar para white
