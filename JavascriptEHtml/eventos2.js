@@ -47,3 +47,22 @@ caixa.addEventListener('keyup', function(event){
 // nesse caso é um texto, se tornar vazio. A função manipuladora ou função em
 // resposta a um evento também mudar o texto da constante mensagem para gerar
 // um feedback
+
+// Mais alguns eventos, dessa vez envolvendo a interface do usuário(UI):
+// load: este evento é acionado quando uma página ou um recurso é completamente carregado.
+// resize: Este evento é acionado quando a janela do navegador é redimensionada pelo usuário.
+// scroll: Este evento é acionado quando o usuário rola a página para cima ou para baixo.
+// focus: Este evento é acionado quando um elemento da página recebe o foco, geralmente
+// por meio de uma ação do usuário, como clicar em um campo de entrada.
+// blur: Este evento é acionado quando um elemento da página perde o foco, ou seja, quando o
+// usuário muda o foco para outro elemento.
+// select: Este evento é acionado quando o usuário seleciona texto em um elemento de entrada
+// de texto ou área de texto.
+// Um exemplo com os eventos acima:
+window.addEventListener('load', function(){
+    console.log('Pagina carregada')
+})
+// acima, window se refere a janela do navegador, ou seja, a janela que o usuário está vendo,
+// então, quando a janela que o usuário verá carregar completamente a função que foi passada
+// diretamente ao addEventListener executará, que por sua vez, apenas imprime uma mensagem
+// no terminal com console.log, isso por conta do tipo de evento load
