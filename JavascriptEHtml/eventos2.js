@@ -66,3 +66,11 @@ window.addEventListener('load', function(){
 // então, quando a janela que o usuário verá carregar completamente a função que foi passada
 // diretamente ao addEventListener executará, que por sua vez, apenas imprime uma mensagem
 // no terminal com console.log, isso por conta do tipo de evento load
+// window pode ter algumas propriedades, um exemplo abaixo:
+window.addEventListener('resize', function(){
+    const infoJanela = document.getElementById('infoJanela')
+    infoJanela.textContent = `Tamanho da janela: ${window.innerHeight}px largura da janela: ${window.innerWidth}px`
+})
+// acima, quando a janela é redimensionada, o evento do tipo resize é ativo, e a função direta dele
+// apenas gerar um feedback sobre o tamanho da janela e a largura que é carregada no texto do elemento
+// html vinculada a variável infoJanela
