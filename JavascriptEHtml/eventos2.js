@@ -74,3 +74,19 @@ window.addEventListener('resize', function(){
 // acima, quando a janela é redimensionada, o evento do tipo resize é ativo, e a função direta dele
 // apenas gerar um feedback sobre o tamanho da janela e a largura que é carregada no texto do elemento
 // html vinculada a variável infoJanela
+
+//  Mais alguns eventos, dessa vez envolvendo o documento como um todo
+//  esse tipo de evento envolve toda a aplicação da pagina com html, alguns tipos abaixo:
+//  DOMContentLoaded: Este evento é disparado quando o HTML inicial do documento foi completamente carregado e analisado,
+//  sem esperar pelo CSS, imagens e subframes para terminar de carregar.
+//  load: O evento load é disparado quando a página inteira (incluindo todos os recursos dependentes como imagens e
+//  folhas de estilo) foi completamente carregada.
+//  beforeunload: Este evento é usado para executar ações quando o usuário está prestes a sair da página.
+//  unload: Disparado quando o documento está sendo descarregado (por exemplo, quando o usuário navega para outra página,
+//  fecha a janela ou recarrega a página).
+// um exemplo com alguns eventos acima:
+document.addEventListener('DOMContentLoaded', function(){
+    console.log('html carregado com sucesso')
+})
+// acima, document se refere ao documento que contém o html, ou seja, a raiz da página e quando carregado
+// exibe uma mensagem no terminal graças ao evento DOMContentLoaded
