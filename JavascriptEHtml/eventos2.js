@@ -87,6 +87,7 @@ window.addEventListener('resize', function(){
 // um exemplo com alguns eventos acima:
 document.addEventListener('DOMContentLoaded', function(){
     console.log('html carregado com sucesso')
+    console.log('teste')
 })
 // acima, document se refere ao documento que contém o html, ou seja, a raiz da página e quando carregado
 // exibe uma mensagem no terminal graças ao evento DOMContentLoaded
