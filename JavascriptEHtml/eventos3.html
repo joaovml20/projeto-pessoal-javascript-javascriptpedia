@@ -1,0 +1,72 @@
+<!DOCTYPE HTML>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site De Exemplo</title>
+</head>
+<body>
+    <form id="formulario">
+        <label for="usernome">Nome do usuário:</label>
+        <input type="text" id="usernome">
+        <br>
+        <label for="useremail">Email:</label>
+        <input type="text" id="useremail">
+        <br>
+        <label for="usermessage">Mensagem:</label>
+        <input type="text" id="usermessage">
+        <button type="submit">Enviar</button>
+    </form>
+    <p id="feedback"></p>
+    <script>
+        //aqui é onde o javascript trabalhara com o html através do método interno
+        // para saber outros meios, verifique na pasta: estruturabasica
+
+        // no arquivo eventos.js e eventos2.js nesta mesma pasta
+        // vimos alguns eventos e como chamamos eles
+        // neste arquivo terá mais eventos
+
+        // Alguns eventos relacionados aos formulários são:
+        // submit: este evento é acionado quando o usuário envia um formulário.
+        // change: Este evento é acionado quando o valor de um elemento de formulário é alterado.
+        // input: Este evento é acionado quando o valor de um elemento de formulário muda devido à entrada do usuário.
+        // Ele é semelhante ao evento change, mas é acionado imediatamente após a alteração, enquanto o change
+        // é acionado apenas quando o elemento perde o foco ou é enviado.
+        // focus: Este evento é acionado quando um elemento de formulário recebe o foco.
+        // blur: Este evento é acionado quando um elemento de formulário perde o foco.
+        // reset: Este evento é acionado quando o usuário clica no botão de redefinição de um formulário.
+        // Um exemplo abaixo com alguns eventos acima:
+        document.addEventListener('DOMContentLoaded', function(){
+            // evento DOMContentLoaded visto no arquivo eventos2.js
+            const form = document.getElementById('formulario')
+            const mensagem = document.getElementById('feedback')
+            form.addEventListener('submit', function(event){
+                // acima, quando o usuário enviar o formulário os códigos abaixo entraram em ação
+                const nome = document.getElementById('usernome')
+                const email = document.getElementById('useremail')
+                const message = document.getElementById('usermessage')
+                if(nome.value.length === 0){
+                    mensagem.textContent = 'Digite um nome'
+                    event.preventDefault();
+                    // objeto e evento preventDefault() visto em outros arquivos,
+                    // mas para se lembrar e resumo rápido, ele impedir qualquer outra ação do formulário,
+                    // ou seja, impedir o envio das informações nesse caso pós estão incompletas
+                } else if (email.value.length === 0){
+                    mensagem.textContent = 'Digite um e-mail'
+                    event.preventDefault();
+                } else if(message.value.length === 0){
+                    mensagem.textContent = 'Digite uma mensagem'
+                    event.preventDefault();
+                } else{
+                   mensagem.textContent = `Formulário enviado com sucesso! com as informações:
+                   Nome: ${nome.value}
+                   Email: ${email.value}
+                   Mensagem: ${message.value}`
+                    event.preventDefault();
+                   // nesse caso de preventDefault, é para fins de demonstração, para mostrar a msg acima
+                }
+            })
+        })
+    </script>
+</body>
+</html>
