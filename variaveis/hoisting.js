@@ -13,4 +13,4 @@ console.log(x)
 // será executado 'ola mundo' normalmente, pos a variavel x nesse momento no programar
 // já recebeu valor
 // isso so acontece com variaveis declaradas com var, com let e const o hoisting não funcionar
-// assim elas podem-so ser usadas após serem declaradas
+// assim elas podem so ser usadas após serem declaradas
