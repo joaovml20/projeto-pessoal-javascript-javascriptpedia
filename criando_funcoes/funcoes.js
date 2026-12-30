@@ -1,4 +1,4 @@
-// criando-funcoes nada mais são que partes de codigos que podem ser chamados atraves
+// criando_funcoes nada mais são que partes de codigos que podem ser chamados atraves
 // de seu nome em qualquer parte do programa(dependendo do seu escopo), eles são uteis
 // para organizar melhor o codigo do programa, por exemplo
 // uma função para executar uma conta numerica e outra para executar apenas mensagens

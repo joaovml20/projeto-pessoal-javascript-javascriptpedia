@@ -1,10 +1,10 @@
-// criando-funcoes nada mais são que partes de codigos que podem ser chamados atraves
+// criando_funcoes nada mais são que partes de codigos que podem ser chamados atraves
 // do seu nome em qualquer parte do programa(dependendo do seu escopo), eles são uteis para
 // organizar melhor o codigo do programa, por exemplo
 // uma função para executar uma conta numerica e outra para executar apenas mensagens
 // assim tornando o programar mais organizado, separando o programar em partes como
 // um quebra-cabeça
-// uma outra maneira de declarar criando-funcoes é com o metodo de Expressão de funções(function express)
+// uma outra maneira de declarar criando_funcoes é com o metodo de Expressão de funções(function express)
 // ela é semelhante ao function declaration, porem é associada a uma variavel e não sofre
 // hoisting, tambem não é mais necessario um nome para chamá-la já que ela vai assumir
 // o nome da variavel assim sendo apenas necessario passar como valor a variavel o seguinte:
